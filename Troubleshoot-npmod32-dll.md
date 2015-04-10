@@ -1,6 +1,7 @@
 ## Troubleshoot - How do I fix a missing *NPMOD32.DLL*?
 ###### Symptom: A legacy Windows program crashed while leaving the cryptic error message.
 *NPMOD32.DLL is missing from your computer*
+
 ![NPMOD32.DLL is missing error in Windows](http://www.defacto2.net/images/help/npmod32.dll.png)
 
 ###### Solution

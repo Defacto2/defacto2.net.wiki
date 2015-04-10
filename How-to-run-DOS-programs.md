@@ -12,7 +12,7 @@ DOSBox is a multi-platform DOS-emulator that is designed to run DOS games on mod
 
 In our opinion DOSBox is the best way to run older DOS based scene productions on a modern computer.
 
-![DOSBox command prompt running on Windows](https://www.defacto2.net/images/help/dosbox-capture.png)
+![DOSBox command prompt running on Windows](http://www.defacto2.net/images/help/dosbox-capture.png)
 
 * [DOSBox website](http://dosbox.sourceforge.net/)
 * [DOSBox forums](http://www.vogons.org/viewforum.php?f=53)
@@ -22,7 +22,7 @@ In our opinion DOSBox is the best way to run older DOS based scene productions o
 ###### D-Fend Reloaded, a graphical environment for DOSBox
 If you would prefer a Windows graphical user interface to use with DOSBox I highly recommend D-Fend Reloaded which includes everything you need within a single software package.
 
-![D-Fend Reloaded graphical user interface running in Windows](https://www.defacto2.net/images/help/d-fend_reloaded-capture.png)
+![D-Fend Reloaded graphical user interface running in Windows](http://www.defacto2.net/images/help/d-fend_reloaded-capture.png)
 
 * [D-Fend Reloaded](http://dfendreloaded.sourceforge.net/)
 

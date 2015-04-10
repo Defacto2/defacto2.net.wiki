@@ -1,6 +1,7 @@
 ## Troubleshoot - How do I fix a missing *D3DRM.DLL*?
 ###### Symptom: A legacy Windows program crashed while leaving the cryptic error message.
 *D3DRM.DLL not loaded*
+
 ![D3DRM.DLL not loaded error in Windows](http://www.defacto2.net/images/help/d3drm.dll.png)
 
 ###### Solution
