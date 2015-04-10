@@ -38,7 +38,7 @@ We are also specifically chasing the following items and magazine issues.
 
 ###### Magazines and publications
 Missing issues and volumes.
-* [The Bad News](https://www.defacto2.net/organisation/the-bad-news) (not the Polish 1990s demo magazine)
+* [The Bad News](https://www.defacto2.net/organisation/the-bad-news) #2-#5 (not the Polish 1990s demo magazine)
 * [Courier Weektop Scorecard](https://www.defacto2.net/organisation/courier-weektop-scorecard)
 * [Galatic Review](https://www.defacto2.net/organisation/galactic-review)
 * [Hype Magazine](https://www.defacto2.net/organisation/hype)
