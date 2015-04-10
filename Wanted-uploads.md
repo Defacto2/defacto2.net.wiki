@@ -24,7 +24,7 @@ We are also specifically chasing the following items and magazine issues.
 ###### FTP sites
 * FTP session captures and user logs.
 * FTP adverts of any type.
-* Old daemonds from the 1990s and 2000s.
+* Old daemons from the 1990s and 2000s.
 * *bftpd, eftpd, xftpd, rftpd, er33td, ftpd4all, eqlftpd*
 
 
@@ -40,7 +40,7 @@ We are also specifically chasing the following items and magazine issues.
 Missing issues and volumes.
 * [The Bad News](https://www.defacto2.net/organisation/the-bad-news) #2-#5 (not the Polish 1990s demo magazine)
 * [Courier Weektop Scorecard](https://www.defacto2.net/organisation/courier-weektop-scorecard)
-* [Galatic Review](https://www.defacto2.net/organisation/galactic-review)
+* [Galactic Review](https://www.defacto2.net/organisation/galactic-review)
 * [Hype Magazine](https://www.defacto2.net/organisation/hype)
 * [Inquisition](https://www.defacto2.net/organisation/inquisition) #13
 * [The Net Monkey Weekly Report](https://www.defacto2.net/organisation/the-net-monkey-weekly-report) #11, #54
