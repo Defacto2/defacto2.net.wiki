@@ -1,5 +1,17 @@
-Welcome to the Defacto2 wiki!
+## Defacto2 Help Wiki
 
-While there is thing here at the moment. This will possibly hold group and site biographies that used to be hosted on the site.
+##### F.A.Q.
+A list of commonly asked questions.
+* [What are .RAR, .7z, .ZIP, .ACE files?](/What-are-RAR-7z-ZIP-ACE-files)
+* [What are the best tools for viewing and editing .NFO .DIZ files](/What-are-the-best-tools-for-viewing-and-editing-NFO-DIZ-files)
 
-In the meantime go visit Defacto2 @ [defacto2.net](http://www.defacto2.net)
+##### DOS programs
+* [What are 16-bit applications (DOS programs)?](/What-are-DOS-Programs)
+* [How to run 16-bit applications (DOS programs)](/How-to-run-DOS-programs)
+
+##### Troubleshoot error messages
+Some of our [downloads](http://www.defacto2.net/file/list/software) use binaries were intended for legacy operating systems. Here are solutions to some common errors that can occur when attempting to run these old programs.
+* [How do I fix a 'missing D3DRM.DLL'?](/Troubleshoot-d3drm-dll)
+* [How do I fix a 'missing NPMOD32.DLL'?](/Troubleshoot-npmod32-dll)
+* [How do I fix a 'Runtime error 200'?'](/Troubleshoot-runtime-error-200)
+* [How do I fix a 'Shrinker.err Dispatcher initialization' error?](/Troubleshoot-shrinker-err)

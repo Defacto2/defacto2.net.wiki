@@ -21,10 +21,10 @@ If you wish to patch the application we have created a guide to help you through
 
 5. In our example we are going to patch *defacto.exe* which is the binary from an early Defacto magazine that suffers from this bug. So run the *UNP* program to decompress the binary.
 `UNP DEFACTO.EXE`
-![Running the UNP program](https://www.defacto2.net/images/help/200-2.png)
+![Running the UNP program](http://www.defacto2.net/images/help/200-2.png)
 
 6. Once the decompression is complete run the *crtfix* program to patch the binary.
 `CRTFIX DEFACTO.EXE`
-![Running the CRTFIX program](https://www.defacto2.net/images/help/200-3.png)
+![Running the CRTFIX program](http://www.defacto2.net/images/help/200-3.png)
 
 That is it, if the crtfix returned a `Fixing code... Fixed.` response then the binary is now patched and in future those annoying runtime error 200 messages should be gone.

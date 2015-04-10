@@ -1,5 +1,7 @@
-## How to run DOS programs?
+## How to run 16-bit applications (DOS programs)?
 Due to the antiquated history of DOS it operates very differently to modern operating systems. It can be extremely difficult to successfully run legacy DOS applications on modern systems. DOS does not have an API such as Direct-X. So programmers for DOS had to include software drivers for any 3rd party hardware they wished to support including audio, graphic and interfaces. This means if you have modern hardware that is not intentionally backwards-compatible with this legacy then the DOS software is not going to be able to recognise and work with it.
+
+![Unsupported 16-bit application](http://www.defacto2.net/images/help/dos-unsupported.png)
 
 This lack of DOS driver uniformity meant hardware support was dependant on the software program rather than the operating system. For optimisation and speed purposes it was common for games and intros to access the hardware directly using a technique known as real address mode. That creates a problem on newer editions of Windows such as 2000, 7, XP and Vista as they block this form of access to the hardware to keep the operating system more secure and stable.
 
@@ -46,3 +48,4 @@ To do this:
 3. Deselect *View* > *Show groups tree*
 4. Deselect *View* > *Show screenshots and sound files*
 
+![D-Fend simplified](http://www.defacto2.net/images/help/d-fend_reloaded-simplified.png)
