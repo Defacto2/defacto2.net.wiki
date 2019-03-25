@@ -1,14 +1,14 @@
-##What are 16-bit applications (DOS programs)?
+## What are 16-bit applications (DOS programs)?
 
-*16-bit application is a modern term used by Windows to describe legacy DOS programs.* 64-bit editions of Windows cannot run 16-bit applications, while 32-bit editions offer partial support.
+_16-bit application is a modern term used by Windows to describe legacy DOS programs._ 64-bit editions of Windows cannot run 16-bit applications, while 32-bit editions offer partial support.
 
-![Unsupported 16-bit application](http://www.defacto2.net/images/help/dos-unsupported.png)
+![Unsupported 16-bit application](https://defacto2.net/images/help/dos-unsupported.png)
 
 ---
 
-*DOS* is the name given to the original type of operating system used on early Intel x86 compatible personal computers. Similar to how the generic term Windows is today used to describe the modern Microsoft based operating systems. All 32-bit Intel and AMD CPU's are backwardly compatible with this DOS legacy. If you were able to find an old floppy drive for your current 32-bit PC you could probably successfully [boot your PC](http://web.archive.org/web/20080804224844/http://oldfiles.org.uk/powerload/bootdisk.htm) into a version of this ancient operating system.
+_DOS_ is the name given to the original type of operating system used on early Intel x86 compatible personal computers. Similar to how the generic term Windows is today used to describe the modern Microsoft based operating systems. All 32-bit Intel and AMD CPU's are backwardly compatible with this DOS legacy. If you were able to find an old floppy drive for your current 32-bit PC you could probably successfully [boot your PC](http://web.archive.org/web/20080804224844/http://oldfiles.org.uk/powerload/bootdisk.htm) into a version of this ancient operating system.
 
-![MS-DOS logo](http://www.defacto2.net/images/help/msdos-logo.png) DOS based operating systems came in a number of different variants which were promoted by different companies. The most well known of these DOS systems and the benchmark for what most software companies would target development towards was [Microsoft's MS-DOS](http://en.wikipedia.org/wiki/MS-DOS).
+![MS-DOS logo](https://defacto2.net/images/help/msdos-logo.png) DOS based operating systems came in a number of different variants which were promoted by different companies. The most well known of these DOS systems and the benchmark for what most software companies would target development towards was [Microsoft's MS-DOS](http://en.wikipedia.org/wiki/MS-DOS).
 
 Interesting enough DOS itself was originally a quick clone of the earlier, popular 8-bit operating system known as [CP/M](http://www.dcast.vbox.co.uk/cpm_over.html). This was a system that was first released by Digital Research back in 1974. Seattle Computer Products a small unknown company created the original PC-DOS, known as [Q-DOS](http://en.wikipedia.org/wiki/QDOS) in 1980. Q-DOS had similar but a less extensive range of functions to CP/M but used the Microsoft QBasic FAT file system.
 
