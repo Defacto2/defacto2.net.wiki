@@ -1,4 +1,4 @@
-# How to: Convert Amiga-era IFF images to PNG on Linux
+### How to: Convert Amiga-era IFF images to PNG on Linux
 
 Install [netpbm](https://netpbm.sourceforge.net/).
 
