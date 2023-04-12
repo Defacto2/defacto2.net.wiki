@@ -21,3 +21,7 @@ Some of our [downloads](https://defacto2.net/file/list/software) use binaries we
 - [How do I fix a 'missing NPMOD32.DLL'?](/Defacto2/defacto2-website/wiki/Troubleshoot-npmod32.dll)
 - [How do I fix a 'Runtime error 200'?'](/Defacto2/defacto2-website/wiki/Troubleshoot-runtime-error-200)
 - [How do I fix a 'Shrinker.err Dispatcher initialization' error?](/Defacto2/defacto2-website/wiki/Troubleshoot-shrinker.err)
+
+#### Conversions
+
+- [Convert Amiga IFF images to PNG on Linux](https://github.com/Defacto2/defacto2.net/wiki/Convert-Amiga-IFF-images-to-PNG-on-Linux)
