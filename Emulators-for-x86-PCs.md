@@ -1,6 +1,6 @@
 # MS-DOS
 
-Many programs hosted on Defacto2 are for MS-DOS (MicroSoft Disk Operating System), the x86 PC platform that predates Microsoft Windows. 
+[Many programs hosted on Defacto2](https://defacto2.net/file/list?output=card&platform=dos&section=) are for MS-DOS (MicroSoft Disk Operating System), the x86 PC platform that predates Microsoft Windows. 
 
 ## DOSBox
 
