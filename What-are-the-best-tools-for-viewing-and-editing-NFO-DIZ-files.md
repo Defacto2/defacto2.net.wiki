@@ -1,13 +1,11 @@
 ## What are the best tools for viewing and editing NFO/DIZ files?
 
-We have a complete collection of various NFO editors and viewers in our file section under the [NFO Tools quick links](https://defacto2.net/file/list/nfotool).
+In the 2020s, [Moebius](https://blocktronics.github.io/moebius/) by Andy Herbert is generally the most suitable viewer for text art. It supports Windows, macOS, and Linux, and the source is available on [GitHub](https://github.com/blocktronics/moebius).
 
-#### Viewing ASCII and ANSI
+[ACiD Draw](https://defacto2.net/f/a83d5d) and [PabloView](https://defacto2.net/f/a83445) for Windows are other possibilities, but their authors have long abandoned both tools.
 
-For viewing ANSI or ASCII art I generally prefer [ACiD Draw for Windows](https://defacto2.net/f/a83d5d). While the application has not been revised in nearly a decade it still is 100% operational on modern Windows installations and has some of the best rendering capabilities of any app.
+We have a complete collection of various historic NFO editors and viewers in our file section under the [NFO Tools quick links](https://defacto2.net/files/nfo-tool).
 
-An alternative viewer for Windows would be [PabloView for Windows](https://defacto2.net/f/a83445). It too is a long abandoned application that has excellent media support and is fully functional on modern Windows installations.
+#### Image Conversion
 
-#### ASCII and ANSI Conversion
-
-For conversion of ASCII and ANSI into raster image formats such as PNG nothing beats the open source project that is [Ansilove](https://www.ansilove.org/). We used to use this tool extensively here at Defacto2 and can recommend it highly for most people.
+Nothing beats [Ansilove](https://www.ansilove.org/), an open-source project for converting ASCII and ANSI into image formats such as PNG. We used this tool extensively here at Defacto2 and highly recommend it.
