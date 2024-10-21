@@ -1,4 +1,4 @@
-## What are the best tools for viewing and editing NFO/DIZ files?
+## Best tools for viewing and editing NFO/DIZ files
 
 In the 2020s, [Moebius](https://blocktronics.github.io/moebius/) by Andy Herbert is generally the most suitable viewer for text art. It supports Windows, macOS, and Linux, and the source is available on [GitHub](https://github.com/blocktronics/moebius).
 
