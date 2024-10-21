@@ -6,7 +6,7 @@ A list of commonly asked questions.
 
 - [Can I batch download the files?](/Defacto2/defacto2-website/wiki/Can-I-batch-download-the-files)
 - [What are .RAR, .7z, .ZIP, .ACE files?](/Defacto2/defacto2-website/wiki/What-are-RAR-7z-ZIP-ACE-files)
-- [What are the best tools for viewing and editing .NFO .DIZ files](/Defacto2/defacto2-website/wiki/What-are-the-best-tools-for-viewing-and-editing-NFO-DIZ-files)
+- [What are the best tools for viewing and editing NFO and DIZ files](/Defacto2/defacto2-website/wiki/What-are-the-best-tools-for-viewing-and-editing-NFO-DIZ-files)
 
 #### DOS programs
 
